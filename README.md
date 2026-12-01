@@ -9,6 +9,7 @@ These scripts reproduce the mzQC files and figures for the use cases in the manu
 
 Running the code of each use case on its `input/` folder will produce files in its `output/` folder
 
+The installation and execution should take a few minutes per use-case on a standard desktop computer.
 
 ## Cloning the repository
 
